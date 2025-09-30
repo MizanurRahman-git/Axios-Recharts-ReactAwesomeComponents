@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Basic",
+    "price": "$19/month",
+    "description": "Perfect for beginners starting their fitness journey.",
+    "features": [
+      "Access to gym equipment",
+      "Locker facility",
+      "1 free personal training session",
+      "Open 6 days a week"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard",
+    "price": "$39/month",
+    "description": "Best for regular gym-goers who want more flexibility.",
+    "features": [
+      "Access to all equipment & cardio zone",
+      "Locker + shower facility",
+      "Group fitness classes (Yoga, Zumba)",
+      "2 personal training sessions",
+      "Open 7 days a week"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium",
+    "price": "$59/month",
+    "description": "For fitness enthusiasts looking for complete support.",
+    "features": [
+      "Unlimited gym + group classes",
+      "Nutrition consultation",
+      "5 personal training sessions",
+      "Sauna & steam room access",
+      "Priority customer support"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Couples Plan",
+    "price": "$99/month",
+    "description": "Train together with your partner and save money.",
+    "features": [
+      "Full gym + group classes access for 2 people",
+      "Shared personal trainer (2 sessions/month)",
+      "Locker + shower facility",
+      "Discount on supplements",
+      "Access to premium facilities"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Elite",
+    "price": "$149/month",
+    "description": "All-inclusive plan for serious athletes & bodybuilders.",
+    "features": [
+      "Unlimited access to all facilities",
+      "Weekly personal training sessions",
+      "Custom workout & diet plan",
+      "Free merchandise & supplements",
+      "VIP lounge & recovery zone"
+    ]
+  }
+]
